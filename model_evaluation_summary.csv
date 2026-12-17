@@ -1,0 +1,10 @@
+Model,Accuracy
+Logistic Regression - Acoustic,0.5615384615384615
+Logistic Regression - Wav2Vec2,0.65
+Logistic Regression - Fused,0.5
+SVM - Acoustic,0.5
+SVM - Wav2Vec2,0.6153846153846154
+SVM - Fused,0.6384615384615384
+Random Forest - Acoustic,0.5
+Random Forest - Wav2Vec2,0.6346153846153846
+Random Forest - Fused,0.5038461538461538
